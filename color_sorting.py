@@ -19,7 +19,7 @@ colors = {
 }
 
 # ThingSpeak channel details
-WRITE_API_KEY = "AOZ6AA12L7UCERQR"  # Replace with your ThingSpeak Write API Key
+WRITE_API_KEY = "A*Z6*A****UCERQR"  # Replace with your ThingSpeak Write API Key
 URL = f'https://api.thingspeak.com/update?api_key={WRITE_API_KEY}'
 
 # Start video capture
